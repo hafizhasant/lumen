@@ -1,5 +1,8 @@
 # Changelog
 
+## [0.1.23] - 2026-12-10
+- versionCode bumped to 23, versionName to 0.1.23
+
 ## [0.1.22] - 2026-11-24
 - Fixed `pointerInput` compile error: passed `Unit` as positional key argument (the key parameter is positional, not named)
 - Bumped versionCode to 22, versionName to 0.1.22
