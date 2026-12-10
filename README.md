@@ -85,7 +85,7 @@ Each GitHub Release tag has an `app-release.apk` asset:
 gh release list
 
 # Download the latest release APK
-gh release download v0.1.9 --output lumen.apk
+gh release download v0.1.22 --output lumen.apk
 
 # Or via the release page
 # https://github.com/hafizhasant/lumen/releases
@@ -97,7 +97,7 @@ gh release download v0.1.9 --output lumen.apk
 |----------|-------|
 | **Package** | `com.example.lumen` |
 | **Display name** | Lumen |
-| **Current release** | `0.1.9` (versionCode 6) |
+| **Current release** | `0.1.22` (versionCode 22) |
 | **Language** | Kotlin |
 | **UI** | Jetpack Compose (Material 3) |
 | **License** | MIT |
